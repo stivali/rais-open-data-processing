@@ -1,0 +1,27 @@
+# R session files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# Local directory listings
+list_rais.txt
+
+# Raw and processed microdata
+*.txt
+*.COMT
+*.comt
+*.csv
+*.zip
+*.7z
+*.parquet
+*.part
+
+# Local data directories
+data/
+download/
+parquet/
+
+# Operating system files
+.DS_Store
+Thumbs.db
